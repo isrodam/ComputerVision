@@ -294,3 +294,11 @@ Este proyecto se desarrolla con fines exclusivamente académicos en el marco del
 - [Modelo en Hugging Face](https://huggingface.co/Marco13423/logo-detection-yolo11s)
 - [Ultralytics YOLO11](https://docs.ultralytics.com)
 - [Briefing original](https://github.com/Factoria-F5-madrid/project-ai-computer-vision-objects)
+
+---
+
+## Capturas de pantalla
+
+![Detección en vídeo con bounding box](screenshots/01_deteccion_video_bounding_box.jpg)
+![Detección de múltiples logos en una imagen](screenshots/02_deteccion_multiples_logos.jpg)
+![Vista general de la app con métricas](screenshots/03_demo_video.jpg)
